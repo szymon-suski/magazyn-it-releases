@@ -6,4 +6,4 @@ Otwórz [instalator 1.0.2](https://github.com/szymon-suski/magazyn-it-releases/r
 
 Pilot nie jest aktualizacją wdrożenia produkcyjnego. Nie zamieszczaj w zgłoszeniach baz, haseł, certyfikatów prywatnych, keytabów ani konfiguracji organizacji.
 
-*
+**Produkcja:** [instalator 1.0.0](https://github.com/szymon-suski/magazyn-it-releases/releases/tag/installer-production-v1.0.0) oraz [paczka 1.0.0](https://github.com/szymon-suski/magazyn-it-releases/releases/tag/v1.0.0). Produkcja używa HTTPS **443**; pilot pozostaje na **8443**. Usługi, katalogi, bazy i kopie obu środowisk są osobne.
